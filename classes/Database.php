@@ -31,12 +31,12 @@ class Database {
         return $this->connection;
     }
     
-    // Méthode pour préparer et exécuter des requêtes
+
     public function prepare($sql) {
         return $this->connection->prepare($sql);
     }
     
-    // Méthode pour obtenir le dernier ID inséré
+    
     public function lastInsertId() {
         return $this->connection->lastInsertId();
     }
